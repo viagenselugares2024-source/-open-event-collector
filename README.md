@@ -23,8 +23,8 @@ The tool does **not** download webpages, execute embedded JavaScript, access dat
 - Detect duplicates by stable SHA-256 content keys
 - JSON CLI output for integration into your own workflow
 
-## Security and release status
+## License and security
 
-**Private review candidate, not publicly licensed.** `UNLICENSED` does not grant redistribution rights. Ownership, third-party rights, and security must be reviewed before choosing a license or making the repository public. See `SECURITY.md` and `docs/PUBLICATION_REVIEW.md`.
+**License: MIT.** See [LICENSE](./LICENSE). The owner's authorization to license this standalone project is recorded; independent legal verification of underlying intellectual-property rights has not been performed. See `SECURITY.md` and `docs/LICENSING_REVIEW.md` for due diligence. GitHub repository visibility is configured separately from the license.
 
 This repository is intentionally independent of any production application. No production integrations, secrets or private datasets are included.
