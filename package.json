@@ -15,5 +15,5 @@
     "demo": "node ./bin/collect.mjs ./examples/sample-events.html --source https://events.example.org/calendar",
     "security:check": "node ./scripts/audit-package.mjs"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
