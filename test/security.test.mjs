@@ -16,8 +16,9 @@ test('does not accept URL credentials or non-HTTPS protocols', () => {
     assert.equal(normalizeEvent({name:'Test', startDate:'2030-02-01T12:00:00Z', url}).url, null);
   }
 });
-test('package declares no runtime dependencies and no public license', async () => {
+test('package uses MIT license and prevents accidental npm publication', async () => {
   const pkg = JSON.parse(await readFile(new URL('../package.json', import.meta.url)));
-  assert.equal(pkg.license, 'UNLICENSED');
+  assert.equal(pkg.license, 'MIT');
+  assert.equal(pkg.private, true);
   assert.equal(Object.keys(pkg.dependencies || {}).length, 0);
 });
