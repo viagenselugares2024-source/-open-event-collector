@@ -1,11 +1,15 @@
 {
   "name": "open-event-collector",
   "version": "0.1.0",
-  "private": false,
+  "private": true,
   "description": "Offline-first JSON-LD event extraction and review toolkit",
   "type": "module",
-  "engines": {"node": ">=20"},
-  "bin": {"open-event-collector": "./bin/collect.mjs"},
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "open-event-collector": "./bin/collect.mjs"
+  },
   "scripts": {
     "test": "node --test",
     "demo": "node ./bin/collect.mjs ./examples/sample-events.html --source https://events.example.org/calendar",
