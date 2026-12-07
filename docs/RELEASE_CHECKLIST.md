@@ -11,15 +11,15 @@
 - [x] Documentation for reviewer and maintainer
 
 ## Mandatory before public release
-- [ ] Confirm distribution rights and provenance (see LICENSING_REVIEW.md)
-- [ ] Select and explicitly approve an open-source license, add LICENSE
-- [ ] Human review of all files and Git commit history
-- [ ] Confirm there is no sensitive data in repository metadata, workflow logs or collaborator settings
-- [ ] Run final workflow on the release candidate
-- [ ] Repository owner explicitly authorizes visibility change
-- [ ] Rename repository to open-event-collector if desired (current GitHub name has leading hyphen)
+- [ ] Owner to independently confirm contract restrictions and underlying distribution rights (see LICENSING_REVIEW.md)
+- [x] Owner explicitly authorized MIT and LICENSE was added
+- [x] Assistant inspected the standalone files and repository tree; owner should separately review code and git history
+- [ ] Owner reviews GitHub repository settings, collaborator access, metadata and workflow logs
+- [ ] Confirm final workflow run succeeds after license changes
+- [x] Repository owner explicitly authorized publication on 2026-12-06
+- [ ] Owner may rename repository to open-event-collector (current name has leading hyphen)
 
-## Post-publication
+## Post-publication (GitHub visibility still private until changed manually)
 - [ ] Publish v0.1.0 release notes after validation
 - [ ] Accept issues and external contributions
 - [ ] Collect real adoption metrics without inventing numbers
