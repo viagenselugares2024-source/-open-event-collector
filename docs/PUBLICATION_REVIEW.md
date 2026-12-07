@@ -2,14 +2,14 @@
 
 Do not switch visibility to public until:
 
-- [ ] Repository owner confirms they own or are authorized to distribute all source code
+- [ ] Underlying rights and applicable contractual obligations independently verified by the owner
 - [ ] Third-party attributions and licenses are reviewed
 - [ ] Security review includes credentials, metadata, commit history, CI permissions and dependency policy
 - [ ] All fixtures are synthetic or properly licensed
 - [ ] No production URLs, privileged endpoints, personal data, private business logic or commercial integrations exist
-- [ ] README and documentation have been manually reviewed for disclosures
-- [ ] A suitable open-source license is selected and added after authorization
-- [ ] CI tests and security checks pass
+- [x] README and documentation reviewed and updated for MIT licensing
+- [x] MIT License authorized by owner and included
+- [ ] Latest CI tests and security checks pass following licensing edits
 - [ ] Repository settings, visibility, collaborators and rules are double-checked
 
 The collector intentionally accepts **local HTML only**. The output status always requires manual editorial review. Do not treat extracted event content as confirmed information.
